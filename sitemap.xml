@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://cs221m.github.io/</loc></url>
+  <url><loc>https://cs221m.github.io/week/1</loc></url>
+  <url><loc>https://cs221m.github.io/week/1/materials</loc></url>
+  <url><loc>https://cs221m.github.io/week/2</loc></url>
+  <url><loc>https://cs221m.github.io/week/2/materials</loc></url>
+  <url><loc>https://cs221m.github.io/week/3</loc></url>
+  <url><loc>https://cs221m.github.io/week/3/materials</loc></url>
+  <url><loc>https://cs221m.github.io/week/4</loc></url>
+  <url><loc>https://cs221m.github.io/week/4/materials</loc></url>
+  <url><loc>https://cs221m.github.io/week/5</loc></url>
+  <url><loc>https://cs221m.github.io/week/5/materials</loc></url>
+  <url><loc>https://cs221m.github.io/extras</loc></url>
+  <url><loc>https://cs221m.github.io/closing</loc></url>
+  <url><loc>https://cs221m.github.io/notebooks/review-of-lms</loc></url>
+  <url><loc>https://cs221m.github.io/notebooks/behavioral-analysis</loc></url>
+  <url><loc>https://cs221m.github.io/notebooks/probes</loc></url>
+  <url><loc>https://cs221m.github.io/notebooks/interventions</loc></url>
+  <url><loc>https://cs221m.github.io/notebooks/causal-mediation-analysis</loc></url>
+  <url><loc>https://cs221m.github.io/notebooks/causal-abstraction-i</loc></url>
+  <url><loc>https://cs221m.github.io/notebooks/counterfactual-design</loc></url>
+  <url><loc>https://cs221m.github.io/notebooks/causal-abstraction-ii</loc></url>
+  <url><loc>https://cs221m.github.io/notebooks/automated-causal-interpretability</loc></url>
+  <url><loc>https://cs221m.github.io/notebooks/rsa-pragmatics</loc></url>
+  <url><loc>https://cs221m.github.io/notebooks/sparse-autoencoders</loc></url>
+</urlset>
